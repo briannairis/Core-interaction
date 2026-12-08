@@ -1,0 +1,15 @@
+body {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 120px;
+  letter-spacing: -0.03em;
+  color: #6360ff;
+}
+
+.name {
+    width: fit-content
+}
+
+.name:hover {
+    color: #0731ee;
+    cursor: crosshair;
+}
