@@ -1,3 +1,4 @@
+/* Remove the default space around the page */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -20,12 +21,11 @@ body {
 }
 
 
-#tile1 { background-color: #fc00c6; }
-#tile2 { background-color: #6e21d4; }
-#tile3 { background-color: #e16ae9; }
-#tile4 { background-color: #38f5df; }
-#tile5 { background-color: #58b7ff; }
-
+#tile1 { background-color: #ff12b4; }
+#tile2 { background-color: #ff84ff; }
+#tile3 { background-color: #9500ff; }
+#tile4 { background-color: #5bfae8; }
+#tile5 { background-color: #00aaff; }
 
 .active {
   background-color: white !important;
